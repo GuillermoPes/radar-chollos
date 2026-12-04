@@ -1,0 +1,20 @@
+{
+  "name": "radar-chollos",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=22.9"
+  },
+  "scripts": {
+    "build": "node --env-file-if-exists=.env src/build.mjs",
+    "post": "node --env-file-if-exists=.env src/telegram.mjs",
+    "indexnow": "node --env-file-if-exists=.env src/indexnow.mjs",
+    "verify": "node src/verificar.mjs",
+    "test": "node --test",
+    "deploy": "wrangler deploy",
+    "preview": "wrangler dev"
+  },
+  "devDependencies": {
+    "wrangler": "^4.171.0"
+  }
+}
